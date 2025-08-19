@@ -1,0 +1,26 @@
+.app-form {
+    padding-block: 4rem;
+    display:grid;
+    margin-bottom: -3rem;
+    background-color:var(--orange);
+    justify-items:center;
+    align-items:center;
+    grid-template-columns: repeat(2, 1fr);
+}
+ .title-text {
+    color:white;
+    font-weight:bold;
+    font-size: 2rem;
+    width:60%;
+}
+
+.app-form .submit {
+    width:max-content;
+    border:none;
+    padding: .8rem 2rem;
+    height:max-content;
+    border-radius: 2rem;
+    color:var(--orange);
+    font-weight:900;
+    font-size:.9rem;
+}

@@ -1,0 +1,134 @@
+.end-info {
+    padding-block:2.5rem;
+    justify-content: center;
+    background-color:var(--dark-gray);
+    display:grid;
+    row-gap:2.5rem;
+    grid-template:
+        "a" 1fr
+        "b" 1fr
+        "c" 1fr 
+        "d" 1fr ;
+}
+
+.sub-links {
+   // padding-inline: 1.2rem;
+
+    opacity:.9;
+    color: white;
+    display:grid;
+    grid-template-rows:repeat(4, max-content);
+    grid-template-columns: repeat(2, max-content);
+    row-gap:1rem;
+    font-size:.9rem;
+    justify-content:space-between;
+
+}
+
+.media-links-container {
+    display:grid;
+    gap:.5rem;
+    justify-content: space-between;
+    align-items:end;
+    grid-template-columns: repeat(5, max-content);
+}
+
+.search-box {
+    grid-area:a;
+    display:grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content:right;
+    gap:1rem;
+    height:max-content;
+}
+
+.search {
+    border:none;
+    border-radius:2rem;
+    background-color:white;
+    padding: 1rem 1.5rem;
+}
+
+.media-link img {
+    aspect-ratio:1/1;
+    width: 2rem;
+}
+
+.media-link {
+    height: max-content;
+}
+
+.submit-form {
+    border-radius:2rem;
+    border:none;
+    color:white;
+    padding-inline: 1.5rem;
+    background-color: var(--orange);
+}
+
+.links {
+    padding-inline: 1rem;
+    grid-area:b;
+}
+
+.seg-two {
+    grid-area: c;
+    display:grid;
+    row-gap:2.5rem;
+    align-items:center;
+    grid-template:
+        "a"
+        "b";
+}
+
+.desc {
+    height:max-content;
+    display:grid;
+    text-align:center;
+    font-size:.8rem;
+    color: var(--gray);
+    grid-area: d;
+}
+
+.footer-logo {
+    margin-inline:auto;
+    grid-area: b;
+}
+
+
+@media (width > 950px) {
+    .footer-logo {
+        grid-area: a;
+    }
+
+    .end-info {
+        padding-inline:8%;
+        justify-content:space-between;
+        grid-template:
+            "a b c"
+            "a b d";
+    }
+    
+    .search-box {
+        width: max-content;
+         grid-area: c;
+    }
+
+    .seg-two {
+        grid-area: a;
+    }
+
+    .desc {
+        text-align:right;
+        grid-area: d;
+    }
+    
+    .links {
+        max-width:500px;
+        width: 25vw;
+        min-width: 320px;
+    }
+    .media-link img {
+        width:1.5rem;
+    }
+}

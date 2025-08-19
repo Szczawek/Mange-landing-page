@@ -1,0 +1,47 @@
+.opinions {
+    padding-top:6rem;
+    cursor:pointer;
+}
+.comments {
+    display:grid;
+    grid-template-columns: repeat(4, 400px);
+    text-align:center;
+}
+
+.post-container {
+    display:grid;
+    gap:2rem;
+    justify-items:center;
+}
+
+.top-box {
+    position:relative;
+    display:grid;
+    height:max-content;
+    color:var(--blue);
+    justify-content:center;
+}
+
+.post-content {
+    width:80%;
+    color: var(--gray);
+}
+
+.profile-pic {
+    height:6rem;
+    left: calc(50% - 3rem);
+    bottom: 40px;
+    position:absolute;
+}
+.profile-pic img {
+    width:6rem;
+}
+@media (width < 950px) {
+    .post-container {
+        min-width: 320px;
+    }
+
+    .comments {
+        grid-template-columns: repeat(4,100%);
+    }
+}
